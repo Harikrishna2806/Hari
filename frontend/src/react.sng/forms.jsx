@@ -1,0 +1,13 @@
+import { useState } from "react";
+
+function Form( ) {
+    const [name,setName]=useState("");
+    return(
+        <>
+        <input type="text" placeholder="enter name" onChange={(e)=>setName(e.target.value)}/>
+        <p>name:{name}</p>
+        </>
+    );
+
+}
+export default Form;
